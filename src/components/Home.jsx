@@ -6,7 +6,6 @@ import "./home.css";
 export default function Home() {
   const { theme, toggleTheme } = useContext(ThemeContext);
   const navigate = useNavigate();
-
   return (
     <div className={`home ${theme}`}>
       <h1>Home Page</h1>
@@ -19,3 +18,29 @@ export default function Home() {
     </div>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
